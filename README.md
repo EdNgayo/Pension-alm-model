@@ -6,7 +6,7 @@ I built it to understand asset-liability management (ALM) beyond the formulas: w
 
 ![Funded status under rate shocks](funded_status_shocks.png)
 
-## What the model does
+## What the model does:
 
 1. **Plan members.** A made-up plan with 700 active members (ages 30 to 64) and 492 retirees (ages 65 to 94). Actives have accrued a pension of 1.5% x years of service x salary, payable from 65. Retirees receive $24,000 a year.
 2. **Expected cash flows.** Each payment is weighted by the probability the member is still alive, using the SOA Standard Ultimate Life Table (Makeham's law):
