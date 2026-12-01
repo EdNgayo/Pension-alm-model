@@ -26,7 +26,7 @@ OUT = Path("output")
 def main():
     OUT.mkdir(exist_ok=True)
 
-    # Liabilities
+    #  Liabilities
     plan = make_sample_plan()
     cfs = expected_cash_flows(plan, indexation=INDEXATION)
     liab = present_value(cfs, BASE_RATE)
