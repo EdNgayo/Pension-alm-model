@@ -1,4 +1,4 @@
-"""Sanity checks. Run with:  python -m pytest"""
+ """Sanity checks. Run with:  python -m pytest"""
 
 import sys
 from pathlib import Path
